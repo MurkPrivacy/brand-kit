@@ -1,0 +1,95 @@
+<div align="center">
+
+<img src="logo/logo-192.png" alt="Murk Privacy logo" width="128" height="128">
+
+# Murk Privacy Brand Kit
+
+Logo, colors and typography for referencing Murk Privacy.
+
+</div>
+
+Murk Privacy is a pre-launch privacy chain. This kit is for press, integrators, community members and anyone who needs to show the Murk Privacy name or logo correctly. The protocol itself is described in the [protocol spec](https://github.com/MurkPrivacy/protocol-spec).
+
+## Logo
+
+The mark is a white, stylized "#" on a dark rounded square. The dark square is part of the logo. Always use the logo with its square.
+
+| Preview | File | Use |
+| --- | --- | --- |
+| <img src="logo/logo-32.png" width="32" alt="32px"> | `logo/logo-32.png` | Small icon, tab, list item |
+| <img src="logo/logo-64.png" width="64" alt="64px"> | `logo/logo-64.png` | Small avatar |
+| <img src="logo/logo-180.png" width="90" alt="180px"> | `logo/logo-180.png` | Touch icon |
+| <img src="logo/logo-192.png" width="96" alt="192px"> | `logo/logo-192.png` | App icon, profile image |
+| <img src="logo/logo-256.webp" width="128" alt="256px"> | `logo/logo-256.webp` | Web, lightweight |
+| <img src="logo/logo-512.png" width="128" alt="512px"> | `logo/logo-512.png` | Large icon |
+| <img src="logo/logo-1254.png" width="128" alt="original"> | `logo/logo-1254.png` | Original master, print and large formats |
+| | `logo/favicon.ico` | Browser favicon |
+
+## Usage
+
+### Do
+
+- Keep clear space around the logo equal to at least one quarter of its width on every side.
+- Keep the minimum size at 24px wide on screen.
+- Scale it proportionally.
+- Place it on plain light or dark backgrounds.
+- Use the original files from this kit.
+
+### Do not
+
+- Do not recolor the mark or the square.
+- Do not stretch, squash, rotate or skew it.
+- Do not add shadows, outlines, glows or effects.
+- Do not remove the dark square and place the bare "#" on a busy background. On photos, gradients or patterns, the dark square must stay.
+- Do not crop it or place other marks inside the clear space.
+- Do not use it in a way that suggests endorsement, partnership or affiliation that does not exist.
+
+## Colors
+
+| Name | Hex | Usage |
+| --- | --- | --- |
+| Logo dark | `#2c2c2d` | Logo square, dark panels |
+| Accent | `#ff6a13` | Highlights, links on dark, large display accents |
+| Accent, text on light | `#c2410c` | Accent text and links on light backgrounds (passes contrast) |
+| Ink | `#11131a` | Primary text on light, page background on dark |
+| Surface | `#f4f5f7` | Light page and card background |
+
+Machine-readable tokens are in [`colors.json`](colors.json).
+
+## Typography
+
+| Role | Font | Notes |
+| --- | --- | --- |
+| Display and body | Bricolage Grotesque | Headlines, body copy, buttons |
+| Labels | JetBrains Mono | Small uppercase labels, code, numbers in tables |
+
+Both fonts are open source and available from common font libraries. Use a system sans-serif as the fallback.
+
+## Name
+
+- Write **Murk Privacy**: two words, capital H and C.
+- Do not write MurkPrivacy, Murkprivacy, murk privacy or Murk Privacy in running text.
+- **MURK PRIVACY** in all capitals is allowed in monospace labels only.
+- The X handle and GitHub organization are written `MurkPrivacy` and `MurkPrivacy`, exactly as registered.
+
+## Files
+
+```
+brand-kit/
+  README.md
+  LICENSE.md
+  colors.json
+  logo/
+    logo-32.png
+    logo-64.png
+    logo-180.png
+    logo-192.png
+    logo-256.webp
+    logo-512.png
+    logo-1254.png
+    favicon.ico
+```
+
+## License
+
+See [LICENSE.md](LICENSE.md). In short: the logo and name are trademarks of the project. You may use them to refer to Murk Privacy. You may not use them to imply endorsement.
