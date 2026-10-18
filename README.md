@@ -8,7 +8,7 @@ Logo, colors and typography for referencing Murk Privacy.
 
 </div>
 
-Murk Privacy is a pre-launch privacy chain. This kit is for press, integrators, community members and anyone who needs to show the Murk Privacy name or logo correctly. The protocol itself is described in the [protocol spec](https://github.com/MurkPrivacy/protocol-spec).
+Murk Privacy is the privacy Layer 0, currently pre-launch: its own network where accounts, payments, swaps, assets and apps are private by default. Website: https://murkprivacy.xyz. This kit is for press, integrators, community members and anyone who needs to show the Murk Privacy name or logo correctly. The protocol itself is described in the [protocol spec](https://github.com/MurkPrivacy/protocol-spec).
 
 ## Logo
 
