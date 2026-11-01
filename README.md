@@ -55,6 +55,8 @@ Pixel values for clear space and a guide to picking a file by size are in [docs/
 - [ ] Nothing suggests endorsement, partnership or affiliation that does not exist.
 - [ ] Any description of the project says it is pre-launch and at the spec stage. Approved wording is in [docs/BOILERPLATE.md](docs/BOILERPLATE.md).
 
+Sizes and layout rules for profile images, headers and post images are in [docs/SOCIAL-IMAGES.md](docs/SOCIAL-IMAGES.md).
+
 ## Colors
 
 | Name | Hex | Usage |
@@ -139,6 +141,7 @@ brand-kit/
     BOILERPLATE.md
     COLOR-PAIRINGS.md
     LOGO-SIZES.md
+    SOCIAL-IMAGES.md
     TYPOGRAPHY.md
   logo/
     logo-32.png
