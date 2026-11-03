@@ -69,3 +69,5 @@ Under 24px the "#" stops reading. Do not shrink the logo further. Use the browse
 3. Width and height are equal.
 4. A quarter of the width is free on every side.
 5. The file is at least as wide as the display width in device pixels.
+
+For profile images, headers and post images, see [SOCIAL-IMAGES.md](SOCIAL-IMAGES.md). It lists the size of each format and the logo file to start from.
