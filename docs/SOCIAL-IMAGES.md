@@ -22,6 +22,20 @@ Export at the listed size. Do not let the platform upscale a smaller file.
 - On the X header, keep the left third clear of text. The profile image covers part of it on most screens.
 - Use one background color from [COLOR-PAIRINGS.md](COLOR-PAIRINGS.md). Flat color reads better at small sizes than gradients or textures.
 
+### Safe area in pixels
+
+The outer 8% of each edge, rounded up to a whole pixel, for each size in the table above.
+
+| Use | Left and right | Top and bottom |
+| --- | --- | --- |
+| X profile image | 32px | 32px |
+| X header | 120px | 40px |
+| X post image | 128px | 72px |
+| GitHub social preview | 103px | 52px |
+| GitHub organization or user avatar | 40px | 40px |
+
+On the X header, the left third is 500px wide. Keep text out of it as well.
+
 ## Text
 
 - Use the approved name "Murk Privacy", two words, as set out in the [README](../README.md#name).
