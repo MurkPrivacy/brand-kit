@@ -24,6 +24,10 @@ Test your layout with the fallbacks on. A page that only looks right with the br
 - Small labels in JetBrains Mono may be uppercase.
 - The project name is written **Murk Privacy** in running text. See [Name](../README.md#name).
 
+## Numbers
+
+Use JetBrains Mono for numbers in tables and for any figure that should line up in a column, such as sizes, hashes and versions. Its digits have equal width, so columns stay aligned. Running text keeps the display font.
+
 ## Color on text
 
 Pair text and background colors using [COLOR-PAIRINGS.md](COLOR-PAIRINGS.md). On light backgrounds, use `--hc-accent-on-light` for accent text and links. `--hc-accent` is for large display accents and for dark backgrounds.
