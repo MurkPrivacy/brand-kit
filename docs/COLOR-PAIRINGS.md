@@ -42,3 +42,16 @@ ratio   = (L_lighter + 0.05) / (L_darker + 0.05)
 ```
 
 If a color in `colors.json` changes, recalculate this page.
+
+A short script that does the same calculation:
+
+```python
+def luminance(hex_color):
+    rgb = [int(hex_color[i:i + 2], 16) / 255 for i in (1, 3, 5)]
+    lin = [c / 12.92 if c <= 0.03928 else ((c + 0.055) / 1.055) ** 2.4 for c in rgb]
+    return 0.2126 * lin[0] + 0.7152 * lin[1] + 0.0722 * lin[2]
+
+def ratio(a, b):
+    hi, lo = sorted((luminance(a), luminance(b)), reverse=True)
+    return round((hi + 0.05) / (lo + 0.05), 2)
+```
