@@ -6,6 +6,7 @@ The logo files in [`logo/`](../logo) are square. This page turns the rules in th
 
 - Clear space is at least one quarter of the logo width on every side.
 - The minimum size is 24px wide on screen.
+- Do not use `logo/logo-1254.png` as a favicon or app icon. Pick the file closest to the display size, so the browser does not scale a large image down.
 - Scale proportionally, and do not enlarge a file past its own pixel size.
 
 ## Clear space per file
