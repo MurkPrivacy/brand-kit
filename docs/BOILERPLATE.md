@@ -5,7 +5,7 @@ Approved text for press, listings, event pages and partner pages that need to de
 ## Name and category
 
 - **Name:** Murk Privacy
-- **Category:** the privacy Layer 0
+- **Category:** The privacy layer of Elysium
 - **Tagline:** Go in public. Come out private.
 - **X handle:** `MurkPrivacy`
 - **GitHub organization:** `MurkPrivacy`
@@ -13,15 +13,15 @@ Approved text for press, listings, event pages and partner pages that need to de
 
 ## One line
 
-The private base layer for onchain finance.
+The privacy layer of Elysium.
 
 ## One sentence
 
-Murk Privacy is a privacy-first Layer 0 network: accounts, payments, swaps, assets and apps are private by default, settle in moments, and connect to Ethereum, Base, Robinhood Chain and Monero.
+Murk Privacy is the privacy layer of Elysium, the Kinetiq L2 for the Hyperliquid ecosystem: accounts, payments, swaps, assets and apps are private by default, settle in moments, and connect to HyperEVM, Hyperliquid and Monero. Fees are paid in HYPE.
 
 ## Short paragraph
 
-Public chains publish every balance, trade and counterparty forever. Murk Privacy makes privacy a property of the base layer instead of an add-on. It is a network of its own, run by an independent validator set, where every account is shielded by default. Users can still prove what they choose, to whom they choose, with view keys and credentials. Private, not shady.
+Public chains publish every balance, trade and counterparty forever. Murk Privacy makes privacy a property of the protocol instead of an add-on. It is a protocol on Elysium, which settles to HyperEVM, where every account is shielded by default. Users can still prove what they choose, to whom they choose, with view keys and credentials. Private, not shady.
 
 ## Status line
 

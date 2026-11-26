@@ -8,28 +8,32 @@ Which foreground and background combinations from the [palette](../README.md#col
 | --- | --- | --- | --- |
 | Ink `#11131a` | Surface `#f4f5f7` | 17.01 | Body text on light |
 | Surface `#f4f5f7` | Ink `#11131a` | 17.01 | Body text on dark |
-| Accent on light `#c2410c` | Surface `#f4f5f7` | 4.75 | Links and accent text on light, any size |
-| Accent on light `#c2410c` | White `#ffffff` | 5.18 | Links and accent text on white |
-| Accent `#ff6a13` | Ink `#11131a` | 6.47 | Links and accents on dark, any size |
-| Accent `#ff6a13` | Logo dark `#2c2c2d` | 4.86 | Accents on dark panels |
-| Surface `#f4f5f7` | Logo dark `#2c2c2d` | 12.79 | Text on dark panels |
-| White `#ffffff` | Logo dark `#2c2c2d` | 13.95 | Text on dark panels, and the "#" on its square |
+| Sub `#5b6170` | Surface `#f4f5f7` | 5.68 | Secondary text on light |
+| Sub `#5b6170` | White `#ffffff` | 6.20 | Secondary text on white |
+| Accent on light `#0f766e` | Surface `#f4f5f7` | 5.02 | Links and accent text on light, any size |
+| Accent on light `#0f766e` | White `#ffffff` | 5.47 | Links and accent text on white |
+| Ink `#11131a` | Accent `#2fd1b2` | 9.62 | Text on a solid mint fill, such as buttons and badges |
+| Accent `#2fd1b2` | Ink `#11131a` | 9.62 | Links and accents on dark, any size |
+| Accent `#2fd1b2` | Logo brown `#512b1c` | 6.36 | Accents on brown panels |
+| Surface `#f4f5f7` | Logo brown `#512b1c` | 11.24 | Text on brown panels |
+| Logo cream `#f7ede4` | Logo brown `#512b1c` | 10.62 | The "#" on its square |
 
 ## Do not use for text
 
 | Foreground | Background | Ratio | Why |
 | --- | --- | --- | --- |
-| Accent `#ff6a13` | Surface `#f4f5f7` | 2.63 | Below 3:1, fails even for large text. Use Accent on light instead |
-| White `#ffffff` | Accent `#ff6a13` | 2.87 | Below 3:1. Do not put white text on an accent fill. Use Ink on the accent fill |
+| Accent `#2fd1b2` | Surface `#f4f5f7` | 1.77 | Below 3:1, fails even for large text. Use Accent on light instead |
+| White `#ffffff` | Accent `#2fd1b2` | 1.93 | Below 3:1. Do not put white text on a mint fill. Use Ink on the mint fill |
+| Sub `#5b6170` | Ink `#11131a` | 2.99 | Below 3:1. Do not use secondary text on dark |
 
-Ink on an Accent fill is 6.47 and is the pairing for buttons and badges with an accent background.
+Ink on an Accent fill is 9.62 and is the pairing for buttons and badges with a mint background.
 
 ## Rules of thumb
 
-1. On light backgrounds, accent text uses `#c2410c`. On dark backgrounds it uses `#ff6a13`.
-2. The bright accent `#ff6a13` on a light background is for large decorative shapes only, never for text or thin lines.
-3. Do not place the logo on an accent fill. Use a plain light or dark background, as in the [usage rules](../README.md#usage).
-4. Use `--hc-accent-on-light` and `--hc-accent` from [`tokens.css`](../tokens.css) so the pairing is chosen by token and not by memory.
+1. On light backgrounds, accent text uses `#0f766e`. On dark backgrounds it uses mint `#2fd1b2`.
+2. Mint `#2fd1b2` on a light background is for large decorative shapes only, never for text or thin lines.
+3. Do not place the logo on a mint fill. Use a plain light or dark background, as in the [usage rules](../README.md#usage).
+4. Use `--hp-accent-on-light` and `--hp-accent` from [`tokens.css`](../tokens.css) so the pairing is chosen by token and not by memory.
 
 ## Reproducing the numbers
 

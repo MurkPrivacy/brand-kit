@@ -8,11 +8,11 @@ Logo, colors and typography for referencing Murk Privacy.
 
 </div>
 
-Murk Privacy is the privacy Layer 0, currently pre-launch: its own network where accounts, payments, swaps, assets and apps are private by default. Website: https://murkprivacy.xyz. This kit is for press, integrators, community members and anyone who needs to show the Murk Privacy name or logo correctly. The protocol itself is described in the [protocol spec](https://github.com/MurkPrivacy/protocol-spec).
+Murk Privacy is the privacy layer of Elysium, currently pre-launch: a protocol where accounts, payments, swaps, assets and apps are private by default. Website: https://murkprivacy.xyz. This kit is for press, integrators, community members and anyone who needs to show the Murk Privacy name or logo correctly. The protocol itself is described in the [protocol spec](https://github.com/MurkPrivacy/protocol-spec).
 
 ## Logo
 
-The mark is a white, stylized "#" on a dark rounded square. The dark square is part of the logo. Always use the logo with its square.
+The mark is a cream, stylized "#" on a dark brown square. The brown square is part of the logo. Always use the logo with its square.
 
 | Preview | File | Use |
 | --- | --- | --- |
@@ -42,13 +42,13 @@ Pixel values for clear space and a guide to picking a file by size are in [docs/
 - Do not recolor the mark or the square.
 - Do not stretch, squash, rotate or skew it.
 - Do not add shadows, outlines, glows or effects.
-- Do not remove the dark square and place the bare "#" on a busy background. On photos, gradients or patterns, the dark square must stay.
+- Do not remove the brown square and place the bare "#" on a busy background. On photos, gradients or patterns, the brown square must stay.
 - Do not crop it or place other marks inside the clear space.
 - Do not use it in a way that suggests endorsement, partnership or affiliation that does not exist.
 
 ### Before you publish
 
-- [ ] The logo includes its dark square and is at least 24px wide.
+- [ ] The logo includes its brown square and is at least 24px wide.
 - [ ] Clear space is at least a quarter of the logo width on every side.
 - [ ] The file is an original from this kit, scaled proportionally.
 - [ ] The name is written Murk Privacy.
@@ -61,11 +61,13 @@ Sizes and layout rules for profile images, headers and post images are in [docs/
 
 | Name | Hex | Usage |
 | --- | --- | --- |
-| Logo dark | `#2c2c2d` | Logo square, dark panels |
-| Accent | `#ff6a13` | Highlights, links on dark, large display accents |
-| Accent, text on light | `#c2410c` | Accent text and links on light backgrounds (passes contrast) |
-| Ink | `#11131a` | Primary text on light, page background on dark |
+| Logo brown | `#512b1c` | Logo square, dark brown panels |
+| Logo cream | `#f7ede4` | The "#" mark on the logo square |
+| Accent (mint) | `#2fd1b2` | Solid fills with ink text, highlights and links on dark |
+| Accent, text on light | `#0f766e` | Accent text and links on light backgrounds (passes contrast) |
+| Ink | `#11131a` | Primary text on light, page background on dark, text on mint fills |
 | Surface | `#f4f5f7` | Light page and card background |
+| Sub | `#5b6170` | Secondary text on light backgrounds |
 
 Machine-readable tokens are in [`colors.json`](colors.json) and [`tokens.css`](tokens.css). Contrast ratios and which colors to pair for text are in [docs/COLOR-PAIRINGS.md](docs/COLOR-PAIRINGS.md).
 
@@ -82,34 +84,36 @@ Casing, fallbacks and do and do not rules for type are in [docs/TYPOGRAPHY.md](d
 
 ## Design tokens
 
-[`colors.json`](colors.json) holds the palette, fonts and logo rules as JSON. [`tokens.css`](tokens.css) holds the same values as CSS custom properties, prefixed `--hc-`. Keep the two files in sync. Run `python3 scripts/check-tokens.py` after editing either one. It lists any value that differs.
+[`colors.json`](colors.json) holds the palette, fonts and logo rules as JSON. [`tokens.css`](tokens.css) holds the same values as CSS custom properties, prefixed `--hp-`. Keep the two files in sync. Run `python3 scripts/check-tokens.py` after editing either one. It lists any value that differs.
 
 | Token | Value |
 | --- | --- |
-| `--hc-logo-dark` | `#2c2c2d` |
-| `--hc-accent` | `#ff6a13` |
-| `--hc-accent-on-light` | `#c2410c` |
-| `--hc-ink` | `#11131a` |
-| `--hc-surface` | `#f4f5f7` |
-| `--hc-font-display` | Bricolage Grotesque, then Inter, system-ui, sans-serif |
-| `--hc-font-mono` | JetBrains Mono, then ui-monospace, monospace |
-| `--hc-logo-min-width` | `24px` |
+| `--hp-logo-brown` | `#512b1c` |
+| `--hp-logo-cream` | `#f7ede4` |
+| `--hp-accent` | `#2fd1b2` |
+| `--hp-accent-on-light` | `#0f766e` |
+| `--hp-ink` | `#11131a` |
+| `--hp-surface` | `#f4f5f7` |
+| `--hp-sub` | `#5b6170` |
+| `--hp-font-display` | Bricolage Grotesque, then Inter, system-ui, sans-serif |
+| `--hp-font-mono` | JetBrains Mono, then ui-monospace, monospace |
+| `--hp-logo-min-width` | `24px` |
 
 ```css
 @import url("tokens.css");
 
 body {
-  background: var(--hc-surface);
-  color: var(--hc-ink);
-  font-family: var(--hc-font-display);
+  background: var(--hp-surface);
+  color: var(--hp-ink);
+  font-family: var(--hp-font-display);
 }
 
 a {
-  color: var(--hc-accent-on-light); /* on dark backgrounds use --hc-accent */
+  color: var(--hp-accent-on-light); /* on dark backgrounds use --hp-accent */
 }
 
 .label {
-  font-family: var(--hc-font-mono);
+  font-family: var(--hp-font-mono);
   text-transform: uppercase;
 }
 ```
@@ -122,10 +126,10 @@ Approved one-line, one-sentence and paragraph descriptions, plus the status line
 
 ## Name
 
-- Write **Murk Privacy**: two words, capital H and C.
+- Write **Murk Privacy**: two words, capital H and P.
 - Do not write MurkPrivacy, Murkprivacy, murk privacy or Murk Privacy in running text.
 - **MURK PRIVACY** in all capitals is allowed in monospace labels only.
-- The X handle and GitHub organization are written `MurkPrivacy` and `MurkPrivacy`, exactly as registered.
+- The X handle and GitHub organization are written `MurkPrivacy`, exactly as registered.
 
 ## Files
 

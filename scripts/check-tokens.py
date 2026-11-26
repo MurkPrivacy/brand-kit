@@ -17,16 +17,18 @@ css = (root / "tokens.css").read_text()
 # Read every custom property in tokens.css: name -> value.
 props = {
     name: value.strip().strip(";").strip()
-    for name, value in re.findall(r"(--hc-[a-z-]+)\s*:\s*([^;]+);", css)
+    for name, value in re.findall(r"(--hp-[a-z-]+)\s*:\s*([^;]+);", css)
 }
 
 expected = {
-    "--hc-logo-dark": data["colors"]["logoDark"]["hex"],
-    "--hc-accent": data["colors"]["accent"]["hex"],
-    "--hc-accent-on-light": data["colors"]["accentOnLight"]["hex"],
-    "--hc-ink": data["colors"]["ink"]["hex"],
-    "--hc-surface": data["colors"]["surface"]["hex"],
-    "--hc-logo-min-width": f'{data["logo"]["minimumWidthPx"]}px',
+    "--hp-logo-brown": data["colors"]["logoBrown"]["hex"],
+    "--hp-logo-cream": data["colors"]["logoCream"]["hex"],
+    "--hp-accent": data["colors"]["accent"]["hex"],
+    "--hp-accent-on-light": data["colors"]["accentOnLight"]["hex"],
+    "--hp-ink": data["colors"]["ink"]["hex"],
+    "--hp-surface": data["colors"]["surface"]["hex"],
+    "--hp-sub": data["colors"]["sub"]["hex"],
+    "--hp-logo-min-width": f'{data["logo"]["minimumWidthPx"]}px',
 }
 
 
@@ -35,8 +37,8 @@ def font_stack(entry):
     return f'{family}, {entry["fallback"]}'
 
 
-expected["--hc-font-display"] = font_stack(data["fonts"]["display"])
-expected["--hc-font-mono"] = font_stack(data["fonts"]["mono"])
+expected["--hp-font-display"] = font_stack(data["fonts"]["display"])
+expected["--hp-font-mono"] = font_stack(data["fonts"]["mono"])
 
 problems = []
 for name, want in expected.items():

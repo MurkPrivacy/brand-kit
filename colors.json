@@ -1,11 +1,13 @@
 {
   "name": "Murk Privacy",
   "colors": {
-    "logoDark": { "hex": "#2c2c2d", "usage": "Logo square, dark panels" },
-    "accent": { "hex": "#ff6a13", "usage": "Highlights, links on dark, large display accents" },
-    "accentOnLight": { "hex": "#c2410c", "usage": "Accent text and links on light backgrounds" },
-    "ink": { "hex": "#11131a", "usage": "Primary text on light, page background on dark" },
-    "surface": { "hex": "#f4f5f7", "usage": "Light page and card background" }
+    "logoBrown": { "hex": "#512b1c", "usage": "Logo square, dark brown panels" },
+    "logoCream": { "hex": "#f7ede4", "usage": "The \"#\" mark on the logo square" },
+    "accent": { "hex": "#2fd1b2", "usage": "Mint. Solid fills such as buttons and badges (with ink text), highlights and links on dark" },
+    "accentOnLight": { "hex": "#0f766e", "usage": "Accent text and links on light backgrounds" },
+    "ink": { "hex": "#11131a", "usage": "Primary text on light, page background on dark, text on mint fills" },
+    "surface": { "hex": "#f4f5f7", "usage": "Light page and card background" },
+    "sub": { "hex": "#5b6170", "usage": "Secondary text on light backgrounds" }
   },
   "fonts": {
     "display": { "family": "Bricolage Grotesque", "fallback": "Inter, system-ui, sans-serif" },

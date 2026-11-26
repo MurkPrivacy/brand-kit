@@ -13,8 +13,8 @@ This page expands the [Typography](../README.md#typography) table in the README.
 
 The fonts are not bundled in this kit. If they fail to load, the fallback stacks in [`tokens.css`](../tokens.css) apply:
 
-- `--hc-font-display`: Bricolage Grotesque, then Inter, system-ui, sans-serif
-- `--hc-font-mono`: JetBrains Mono, then ui-monospace, monospace
+- `--hp-font-display`: Bricolage Grotesque, then Inter, system-ui, sans-serif
+- `--hp-font-mono`: JetBrains Mono, then ui-monospace, monospace
 
 Test your layout with the fallbacks on. A page that only looks right with the brand fonts is too fragile.
 
@@ -30,7 +30,7 @@ Use JetBrains Mono for numbers in tables and for any figure that should line up 
 
 ## Color on text
 
-Pair text and background colors using [COLOR-PAIRINGS.md](COLOR-PAIRINGS.md). On light backgrounds, use `--hc-accent-on-light` for accent text and links. `--hc-accent` is for large display accents and for dark backgrounds.
+Pair text and background colors using [COLOR-PAIRINGS.md](COLOR-PAIRINGS.md). On light backgrounds, use `--hp-accent-on-light` for accent text and links. `--hp-accent` is for solid fills with ink text and for dark backgrounds.
 
 ## Do
 
