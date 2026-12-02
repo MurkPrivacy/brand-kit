@@ -6,7 +6,7 @@ Approved text for press, listings, event pages and partner pages that need to de
 
 - **Name:** Murk Privacy
 - **Category:** The privacy layer of Elysium
-- **Tagline:** Go in public. Come out private.
+- **Tagline:** The surface stays calm. Everything below is yours.
 - **X handle:** `MurkPrivacy`
 - **GitHub organization:** `MurkPrivacy`
 - **Website:** https://murkprivacy.xyz
