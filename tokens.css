@@ -1,23 +1,26 @@
 /*
  * Murk Privacy design tokens.
  * Same values as colors.json. Colors and fonts are the ones defined in this kit.
- * Fonts are not bundled. Load Bricolage Grotesque and JetBrains Mono yourself,
- * or the fallbacks apply.
+ * Fonts are not bundled. Load Newsreader, Bricolage Grotesque and JetBrains Mono
+ * yourself, or the fallbacks apply.
  */
 :root {
   /* Colors */
-  --hp-logo-brown: #512b1c;       /* Logo square, dark brown panels */
-  --hp-logo-cream: #f7ede4;       /* The "#" mark on the logo square */
-  --hp-accent: #2fd1b2;           /* Mint. Solid fills (with ink text), highlights and links on dark */
-  --hp-accent-on-light: #0f766e;  /* Accent text and links on light backgrounds */
-  --hp-ink: #11131a;              /* Primary text on light, page background on dark, text on mint fills */
-  --hp-surface: #f4f5f7;          /* Light page and card background */
-  --hp-sub: #5b6170;              /* Secondary text on light backgrounds */
+  --murk-murk: #0d120f;        /* Page background, the tile behind the mark */
+  --murk-deep: #080b09;        /* Below-the-surface background, footers, wells */
+  --murk-card: #141b17;        /* Cards and raised panels */
+  --murk-muted: #1d2621;       /* Inputs, hover states, subtle fills */
+  --murk-line: #2e3a33;        /* Borders and dividers. Not for text */
+  --murk-silt: #e2ddcc;        /* Primary text, the mark on murk */
+  --murk-sub: #969a8b;         /* Secondary text */
+  --murk-lichen: #c6cf74;      /* The one accent. Solid fills with murk text, highlights */
+  --murk-lichen-text: #cdd680; /* Lichen as text and links on murk */
 
   /* Typography */
-  --hp-font-display: "Bricolage Grotesque", Inter, system-ui, sans-serif;
-  --hp-font-mono: "JetBrains Mono", ui-monospace, monospace;
+  --murk-font-display: "Newsreader", ui-serif, Georgia, serif;
+  --murk-font-body: "Bricolage Grotesque", ui-sans-serif, system-ui, sans-serif;
+  --murk-font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
 
   /* Logo */
-  --hp-logo-min-width: 24px;
+  --murk-logo-min-width: 16px;
 }

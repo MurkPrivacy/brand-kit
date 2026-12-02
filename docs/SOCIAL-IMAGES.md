@@ -4,13 +4,17 @@ Sizes and layout rules for images posted to social profiles and repositories. Th
 
 ## Sizes
 
-| Use | Size in pixels | Ratio | Logo file to start from |
+| Use | Size in pixels | Ratio | File to start from |
 | --- | --- | --- | --- |
-| X profile image | 400 x 400 | 1:1 | `logo/logo-512.png` |
-| X header | 1500 x 500 | 3:1 | `logo/logo-512.png` |
-| X post image | 1600 x 900 | 16:9 | `logo/logo-512.png` |
-| GitHub social preview | 1280 x 640 | 2:1 | `logo/logo-512.png` |
-| GitHub organization or user avatar | 500 x 500 | 1:1 | `logo/logo-1254.png` |
+| X profile image | 400 x 400 | 1:1 | `logo/murk-avatar-400.png` |
+| X header | 1500 x 500 | 3:1 | `logo/murk-mark-512.png` on murk |
+| X post image | 1600 x 900 | 16:9 | `logo/murk-mark-512.png` on murk |
+| GitHub social preview | 1280 x 640 | 2:1 | `social/og.png`, extended to 1280 x 640 |
+| GitHub organization or user avatar | 500 x 500 | 1:1 | `logo/murk-tile-1024.png` |
+
+## Ready-made card
+
+`social/og.png` is the link preview card, 1200 x 630 (about 1.91:1), the size used by Open Graph and X link cards. Use it as it is, or as the reference for layout.
 
 Export at the listed size. Do not let the platform upscale a smaller file.
 
@@ -18,9 +22,9 @@ Export at the listed size. Do not let the platform upscale a smaller file.
 
 - One message per image. A headline and at most one short supporting line.
 - The headline is the largest element. It should be readable on a phone without opening the image.
-- Keep text and the logo out of the outer 8% of every edge. Platforms crop and round corners differently.
+- Keep text and the mark out of the outer 8% of every edge. Platforms crop and round corners differently.
 - On the X header, keep the left third clear of text. The profile image covers part of it on most screens.
-- Use one background color from [COLOR-PAIRINGS.md](COLOR-PAIRINGS.md). Flat color reads better at small sizes than gradients or textures.
+- Use murk `#0d120f` or deep `#080b09` as the background, with silt text and the silt mark. Flat color reads better at small sizes than gradients or textures. Lichen is for one highlight at most.
 
 ### Safe area in pixels
 

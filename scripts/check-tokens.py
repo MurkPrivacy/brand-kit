@@ -17,18 +17,20 @@ css = (root / "tokens.css").read_text()
 # Read every custom property in tokens.css: name -> value.
 props = {
     name: value.strip().strip(";").strip()
-    for name, value in re.findall(r"(--hp-[a-z-]+)\s*:\s*([^;]+);", css)
+    for name, value in re.findall(r"(--murk-[a-z-]+)\s*:\s*([^;]+);", css)
 }
 
 expected = {
-    "--hp-logo-brown": data["colors"]["logoBrown"]["hex"],
-    "--hp-logo-cream": data["colors"]["logoCream"]["hex"],
-    "--hp-accent": data["colors"]["accent"]["hex"],
-    "--hp-accent-on-light": data["colors"]["accentOnLight"]["hex"],
-    "--hp-ink": data["colors"]["ink"]["hex"],
-    "--hp-surface": data["colors"]["surface"]["hex"],
-    "--hp-sub": data["colors"]["sub"]["hex"],
-    "--hp-logo-min-width": f'{data["logo"]["minimumWidthPx"]}px',
+    "--murk-murk": data["colors"]["murk"]["hex"],
+    "--murk-deep": data["colors"]["deep"]["hex"],
+    "--murk-card": data["colors"]["card"]["hex"],
+    "--murk-muted": data["colors"]["muted"]["hex"],
+    "--murk-line": data["colors"]["line"]["hex"],
+    "--murk-silt": data["colors"]["silt"]["hex"],
+    "--murk-sub": data["colors"]["sub"]["hex"],
+    "--murk-lichen": data["colors"]["lichen"]["hex"],
+    "--murk-lichen-text": data["colors"]["lichenText"]["hex"],
+    "--murk-logo-min-width": f'{data["logo"]["minimumWidthPx"]}px',
 }
 
 
@@ -37,8 +39,9 @@ def font_stack(entry):
     return f'{family}, {entry["fallback"]}'
 
 
-expected["--hp-font-display"] = font_stack(data["fonts"]["display"])
-expected["--hp-font-mono"] = font_stack(data["fonts"]["mono"])
+expected["--murk-font-display"] = font_stack(data["fonts"]["display"])
+expected["--murk-font-body"] = font_stack(data["fonts"]["body"])
+expected["--murk-font-mono"] = font_stack(data["fonts"]["mono"])
 
 problems = []
 for name, want in expected.items():

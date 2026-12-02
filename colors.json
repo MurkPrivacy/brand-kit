@@ -1,20 +1,23 @@
 {
   "name": "Murk Privacy",
   "colors": {
-    "logoBrown": { "hex": "#512b1c", "usage": "Logo square, dark brown panels" },
-    "logoCream": { "hex": "#f7ede4", "usage": "The \"#\" mark on the logo square" },
-    "accent": { "hex": "#2fd1b2", "usage": "Mint. Solid fills such as buttons and badges (with ink text), highlights and links on dark" },
-    "accentOnLight": { "hex": "#0f766e", "usage": "Accent text and links on light backgrounds" },
-    "ink": { "hex": "#11131a", "usage": "Primary text on light, page background on dark, text on mint fills" },
-    "surface": { "hex": "#f4f5f7", "usage": "Light page and card background" },
-    "sub": { "hex": "#5b6170", "usage": "Secondary text on light backgrounds" }
+    "murk": { "hex": "#0d120f", "usage": "Page background, the tile behind the mark" },
+    "deep": { "hex": "#080b09", "usage": "Below-the-surface background, footers, wells" },
+    "card": { "hex": "#141b17", "usage": "Cards and raised panels" },
+    "muted": { "hex": "#1d2621", "usage": "Inputs, hover states, subtle fills" },
+    "line": { "hex": "#2e3a33", "usage": "Borders and dividers. Not for text" },
+    "silt": { "hex": "#e2ddcc", "usage": "Primary text, the mark on murk" },
+    "sub": { "hex": "#969a8b", "usage": "Secondary text on murk, deep, card and muted" },
+    "lichen": { "hex": "#c6cf74", "usage": "The one accent. Solid fills such as buttons and badges (with murk text), highlights" },
+    "lichenText": { "hex": "#cdd680", "usage": "Lichen as text and links on murk, a touch lighter for reading" }
   },
   "fonts": {
-    "display": { "family": "Bricolage Grotesque", "fallback": "Inter, system-ui, sans-serif" },
-    "mono": { "family": "JetBrains Mono", "fallback": "ui-monospace, monospace" }
+    "display": { "family": "Newsreader", "fallback": "ui-serif, Georgia, serif" },
+    "body": { "family": "Bricolage Grotesque", "fallback": "ui-sans-serif, system-ui, sans-serif" },
+    "mono": { "family": "JetBrains Mono", "fallback": "ui-monospace, SFMono-Regular, monospace" }
   },
   "logo": {
-    "minimumWidthPx": 24,
-    "clearSpace": "one quarter of the logo width on every side"
+    "minimumWidthPx": 16,
+    "clearSpace": "one quarter of the mark width on every side"
   }
 }

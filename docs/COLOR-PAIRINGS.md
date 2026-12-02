@@ -2,38 +2,46 @@
 
 Which foreground and background combinations from the [palette](../README.md#colors) are readable. Contrast ratios are calculated with the WCAG 2.1 relative luminance formula from the hex values in [`colors.json`](../colors.json) and rounded to two decimals. WCAG asks for at least 4.5:1 for body text, 3:1 for large text (about 24px, or 19px bold) and for interface graphics.
 
+Murk Privacy is a dark brand. Text is silt, the accent is lichen, and backgrounds step from deep through murk and card to muted.
+
 ## Approved pairings
 
 | Foreground | Background | Ratio | Use for |
 | --- | --- | --- | --- |
-| Ink `#11131a` | Surface `#f4f5f7` | 17.01 | Body text on light |
-| Surface `#f4f5f7` | Ink `#11131a` | 17.01 | Body text on dark |
-| Sub `#5b6170` | Surface `#f4f5f7` | 5.68 | Secondary text on light |
-| Sub `#5b6170` | White `#ffffff` | 6.20 | Secondary text on white |
-| Accent on light `#0f766e` | Surface `#f4f5f7` | 5.02 | Links and accent text on light, any size |
-| Accent on light `#0f766e` | White `#ffffff` | 5.47 | Links and accent text on white |
-| Ink `#11131a` | Accent `#2fd1b2` | 9.62 | Text on a solid mint fill, such as buttons and badges |
-| Accent `#2fd1b2` | Ink `#11131a` | 9.62 | Links and accents on dark, any size |
-| Accent `#2fd1b2` | Logo brown `#512b1c` | 6.36 | Accents on brown panels |
-| Surface `#f4f5f7` | Logo brown `#512b1c` | 11.24 | Text on brown panels |
-| Logo cream `#f7ede4` | Logo brown `#512b1c` | 10.62 | The "#" on its square |
+| Silt `#e2ddcc` | Murk `#0d120f` | 13.91 | Body text, the mark |
+| Silt `#e2ddcc` | Deep `#080b09` | 14.54 | Body text in footers and wells |
+| Silt `#e2ddcc` | Card `#141b17` | 12.89 | Body text on cards |
+| Silt `#e2ddcc` | Muted `#1d2621` | 11.43 | Text in inputs and hover states |
+| Sub `#969a8b` | Murk `#0d120f` | 6.57 | Secondary text |
+| Sub `#969a8b` | Deep `#080b09` | 6.87 | Secondary text in footers |
+| Sub `#969a8b` | Card `#141b17` | 6.08 | Secondary text on cards |
+| Sub `#969a8b` | Muted `#1d2621` | 5.40 | Secondary text on muted fills |
+| Lichen `#c6cf74` | Murk `#0d120f` | 11.33 | Accents, highlights, links, any size |
+| Lichen text `#cdd680` | Murk `#0d120f` | 12.18 | Links and accent text in body copy |
+| Lichen text `#cdd680` | Card `#141b17` | 11.28 | Links and accent text on cards |
+| Murk `#0d120f` | Lichen `#c6cf74` | 11.33 | Text on a solid lichen fill, such as buttons and badges |
+| Deep `#080b09` | Lichen `#c6cf74` | 11.84 | Text on a lichen fill, alternative |
+| Murk `#0d120f` | Silt `#e2ddcc` | 13.91 | The murk mark on silt, text on a silt fill |
 
 ## Do not use for text
 
 | Foreground | Background | Ratio | Why |
 | --- | --- | --- | --- |
-| Accent `#2fd1b2` | Surface `#f4f5f7` | 1.77 | Below 3:1, fails even for large text. Use Accent on light instead |
-| White `#ffffff` | Accent `#2fd1b2` | 1.93 | Below 3:1. Do not put white text on a mint fill. Use Ink on the mint fill |
-| Sub `#5b6170` | Ink `#11131a` | 2.99 | Below 3:1. Do not use secondary text on dark |
+| Line `#2e3a33` | Murk `#0d120f` | 1.59 | Below 3:1. Line is for borders and dividers only |
+| Line `#2e3a33` | Card `#141b17` | 1.48 | Below 3:1. Line is for borders and dividers only |
+| Silt `#e2ddcc` | Lichen `#c6cf74` | 1.23 | Below 3:1. Do not put silt text on a lichen fill. Use murk |
+| Sub `#969a8b` | Lichen `#c6cf74` | 1.73 | Below 3:1. Do not put secondary text on a lichen fill |
 
-Ink on an Accent fill is 9.62 and is the pairing for buttons and badges with a mint background.
+Murk on a lichen fill is 11.33 and is the pairing for buttons and badges with a lichen background.
 
 ## Rules of thumb
 
-1. On light backgrounds, accent text uses `#0f766e`. On dark backgrounds it uses mint `#2fd1b2`.
-2. Mint `#2fd1b2` on a light background is for large decorative shapes only, never for text or thin lines.
-3. Do not place the logo on a mint fill. Use a plain light or dark background, as in the [usage rules](../README.md#usage).
-4. Use `--hp-accent-on-light` and `--hp-accent` from [`tokens.css`](../tokens.css) so the pairing is chosen by token and not by memory.
+1. Body text is silt on murk. Secondary text is sub, never a darker gray.
+2. Lichen is the only accent. Use it sparingly, for one action or one highlight per view.
+3. Use lichen text `#cdd680` for links and accent text in running copy, and lichen `#c6cf74` for fills and large accents.
+4. Line is a border color. Do not set text in it.
+5. Do not place the mark on a lichen fill. Use a plain murk, deep or silt background, as in the [usage rules](../README.md#usage).
+6. Use the `--murk-` tokens from [`tokens.css`](../tokens.css) so the pairing is chosen by token and not by memory.
 
 ## Reproducing the numbers
 
