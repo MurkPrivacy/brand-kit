@@ -126,8 +126,8 @@ Approved one-line, one-sentence and paragraph descriptions, plus the status line
 
 ## Name
 
-- Write **Murk Privacy**: two words, capital H and P.
-- Do not write MurkPrivacy, Murkprivacy, murk privacy or Murk Privacy in running text.
+- Write **Murk Privacy**: two words, capital M and P.
+- Do not write MurkPrivacy, Murkprivacy, murk privacy or Murk-Privacy in running text.
 - **MURK PRIVACY** in all capitals is allowed in monospace labels only.
 - The X handle and GitHub organization are written `MurkPrivacy`, exactly as registered.
 
